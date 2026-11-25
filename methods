@@ -1,0 +1,93 @@
+package hii;
+
+public class mkethods {
+
+	public static void main(String[] args) {
+	String name="kanishka";
+	System.out.println(name.length());
+	System.out.println(name.toLowerCase());
+	System.out.println(name.toUpperCase());
+	System.out.println(name.charAt(0));
+	System.out.println(name.charAt(3));
+	System.out.println(name.contains("kani"));
+	System.out.println(name.contains("hii"));
+  	//math
+		System.out.println((Math.sqrt(64)));
+		System.out.println((Math.max(10, 20)));
+		System.out.println((Math.min(10, 20)));
+		System.out.println((Math.abs(-50)));
+    //character
+		char ch='A';
+		System.out.println(Character.isLetter(ch));
+		System.out.println(Character.isAlphabetic(ch));
+		System.out.println(Character.isUpperCase(ch));
+		System.out.println(Character.isLowerCase(ch));
+    //	static method
+	//no parameters,no return type
+static void ok() {
+	System.out.println("welcome");
+}
+	
+
+	public static void main(String[] args) {
+		ok();
+    //with parameters-return type
+	static void add(int a,int b) {
+		System.out.println("sum :"+(a+b));
+	}
+	public static void main(String[]arg) {
+		add(10,20);
+    // no parameter and return type
+	static int no() {
+		int a=200;
+		return a;
+		
+	}
+	public static void main(String[]arg) {
+		int result=no();
+		System.out.println(result);
+    //with parameter and return type
+	static int no(int a,int b) {
+		return a*b;
+		
+	}
+	public static void main(String[]args) {
+		int result=no(5,4);
+		System.out.println("Result:"+result);
+    //	Largest of 2 number
+	static int largest(int a ,int b) {
+		if (a>b)
+			return a;
+		else
+			return b;
+		}
+	public static void main(String[]args) {
+		System.out.println(largest(50,100));
+    //Parameter - No Return Value
+ void hiii(int a,int b)
+  {
+      System.out.println("Sum:"+(a+b));
+  }
+  public static void main(String[] args)
+  {
+      Methods obj = new Methods();
+      obj.hiii(50,20);
+	
+//parameter and no return
+	void hii(int a,int b) {
+		System.out.println("sum:"+(a+b));
+	}
+public static void main(String[]args) {
+	Methods obj=new Methods();
+			obj.hii(10, 20);
+      
+
+	}
+}
+	}
+	}
+		
+		
+	}
+
+}
