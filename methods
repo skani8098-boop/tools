@@ -85,6 +85,154 @@ public static void main(String[]args) {
 	}
 }
 	}
+//rectangle area method
+	static void area(int length,int width) {
+		int result=length*width;
+		System.out.println("Area="+result);
+	}
+	public static void main(String[]args) {
+		area(10,5);
+	}
+//simple intereset
+	static void interest(int p,int r,int t) {
+	int si=(p*r*t)/100;
+	System.out.println("simple interest="+si);
+	}
+public static void main(String[]args) {
+	interest(10000,5,3);
+}
+}
+	factorial
+	static void factorial(int n) {
+		int fact=1;
+		for(int i=1;i<n;i++) {
+			fact=fact*i;
+		}
+		System.out.println("factorial="+fact);
+	}
+	public static void main(String[]args) {
+		factorial(5);
+	}
+}
+//reverse order
+	static void reverse(int num) {
+		int rev=0;
+		while(num>0) {
+			int digit=num%10;
+			rev=rev*10+digit;
+			num=num/10;
+		}
+		System.out.println("reverse="+rev);
+	}
+	public static void main(String[]args) {
+		reverse(123456);
+	}
+//pallindrome
+	static void pallindrome(int num) {
+		int original=num;
+		int rev=0;
+		while(num>0) {
+			int digit=num%10;
+			rev=rev*10+digit;
+			num=num/10;
+			
+		}
+		if(original==rev) {
+			System.out.println("palindrome");
+		}else {
+			System.out.println("not pallindrome");
+		}
+	}
+		public static void main(String[]args) {
+			pallindrome(121);
+		}
+	}
+//	prime number
+	static void prime(int num) {
+		int count=0;
+		for(int i=1;i<=num;i++) {
+			if(num%i==0) {
+				count++;
+				
+			}
+		}
+		if(count==2) {
+			System.out.println("prime number");
+		}else {
+			System.out.println("not prime number ");
+		}
+	}
+	public static void main(String[]args) {
+		prime (7);
+	}
+}
+//sum
+	static void sumdigits(int num) {
+		int sum=0;
+		while(num>0) {
+			int digit=num%10;
+			sum=sum+digit;
+			num=num/10;
+		}
+		System.out.println("sum="+sum);
+	}
+	public static void main (String[]args) {
+		sumdigits(1234);
+	}
+}
+//check number
+	   static void checkNumber(int num) {
+
+	        if (num > 0) {
+
+	            System.out.println("Positive Number");
+
+	        } else if (num < 0) {
+
+	            System.out.println("Negative Number");
+
+	        } else {
+
+	            System.out.println("Zero");
+	        }
+	    }
+
+	    public static void main(String[] args) {
+
+	        checkNumber(10);
+
+	    }
+	}		
+		//		multiplication
+
+    static void multiplication(int num) {
+
+        for (int i = 1; i <= 10; i++) {
+
+            System.out.println(num + " x " + i + " = " + (num * i));
+
+        }
+    }
+
+    public static void main(String[] args) {
+
+        multiplication(5);
+
+    }
+}
+		
+		
+	
+
+
+	 
+
+		
+		
+	
+	
+		
+	}
 	}
 		
 		
