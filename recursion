@@ -1,0 +1,117 @@
+package methods;
+
+public class recurision {
+	
+	//recursion
+	//print 1to5
+	static void print(int n) {
+		if(n>5)
+		
+		return;
+		System.out.println(n);
+		print(n+1);
+	
+	}
+	public static void main(String[]args) {
+		print(1);
+    //factorial
+	static int factorial(int n) {
+		if(n==1)
+			return 1;
+		return n*factorial(n-1);
+		
+	}
+public static void main(String[]args) {
+	System.out.println(factorial(5));
+  	//fibinocci
+	static int fibonacci(int n) {
+		if(n<=1)
+			return 1;
+		return  fibonacci(n-1)+ fibonacci(n-2);
+	}
+	public static void main(String[]args) {
+		for(int i=0;i<7;i++) {
+			System.out.println( fibonacci(i)+"");
+      //immutable 
+	public static void main(String[]args) {
+		String a="kanishka";
+		System.out.println("orginal:"+a);
+		a.concat("java");
+		System.out.println("After concat: "+a);
+		//modify
+		String b="kanishka";
+		b=b.concat("Is learning java");
+		System.out.println(b);
+		//to upper case
+		b=b.toUpperCase();
+		System.out.println("toUppercase:"+b);
+		//to lower case
+		b=b.toLowerCase();
+		System.out.println("toLowercase:"+b);
+		//replace
+		a=a.replace("java", "kanishka");
+		System.out.println(b);
+    //String
+		String a="hello";
+		String b=a;
+		a=a.concat("java");
+		System.out.println("a:"+a);
+		System.out.println("b:"+b);
+		//		substring
+		String a="hello world java";
+		System.out.println("substring:"+a.substring(6));
+		System.out.println("substring:"+a.substring(10));
+		//substring--begin,end
+		String b="hello world java";
+		System.out.println("substring:"+b.substring(0,6));
+		System.out.println("substring:"+b.substring(0,1));
+		//contains
+		System.out.println("contains:"+a.contains("java"));
+		System.out.println("contains:"+a.contains("lojini"));
+		//split
+		String course="java,python,c++";
+		String[]arr=course.split("");
+		System.out.println("split");
+		for(String course1:arr) {
+			System.out.println(course1 );
+			
+				Mutable--->BufferBuilder============
+				//StringBuilder
+						StringBuilder s=new StringBuilder("Hello");
+						System.out.println("s:"+s);
+				////append
+//						s.append(" Java");
+//						System.out.println("Append:"+s);
+				////Insert
+//						s.insert(5,"World");
+//						System.out.println("Insert:"+s);
+				////replace
+//						s.replace(0, 5,"Hiii");
+//						System.out.println("Replace:"+s);
+				////delete
+//						s.delete(0, 4);
+//						System.out.println("Delete:"+s);
+				////reverse
+//						s.reverse();
+//						System.out.println("Reverse:"+s);
+				//length
+						System.out.println("Length:"+s.length());
+				//capacity-->New capacity=(Oldx2)+2
+						System.out.println("Capacity:"+s.capacity());
+				//ensurecapacity
+						s.ensureCapacity(50);
+						System.out.println("Ensure:"+s.capacity());
+				//charAt
+//						System.out.println("charAt:"+s.charAt(0));
+//						System.out.println("charAt:"+s.charAt(1));
+				//setCharAt
+								
+//						s.setCharAt(0,'A');
+//						System.out.println("Set Character:"+s);
+					}
+				}
+}
+  
+	}
+
+}
