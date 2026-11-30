@@ -5,6 +5,121 @@ public class lab7 {
 	public static void main(String[] args) {
 	String name ="programming";
 	System.out.println(name.length());
+//		conert into upper case
+		String name="java programing";
+		System.out.println(name.toUpperCase());
+//		convert into  lower case
+		String name="WELCOME";
+		System.out.println(name.toLowerCase());
+//		last character
+		String s="programming";
+		System.out.println("first character:"+s.charAt(0));
+		System.out.println("last character:"+s.charAt(10));
+//		String
+		String s="I love  java";
+		System.out.println(s.contains("java"));
+	
+//	string are equal
+		 String a="java";
+		 String b="java";
+		 System.out.println(a.equals(b));
+//trim
+		String S="hello java";
+		System.out.println(S.trim());
+//replace
+		String S="I love python";
+		System.out.println((S.replace("python","java")));
+		
+		//		math
+		System.out.println(Math.sqrt(144));
+//		largest three number
+		int a=10;
+		int b =39;
+		int c=40;
+		System.out.println(Math.max(a,Math.max(b, c)));
+//		smallest three number
+		int a=20 ;
+		int b=3;
+		int c=40;
+		System.out.println(Math.min(a,Math.min(b, c)));
+//	find the absoult value
+		System.out.println(Math.abs(-250));
+	//find the math.pow()
+		System.out.println(Math.pow(3, 4));
+//character
+		char ch='A';
+		System.out.println(Character.isLetter(ch));
+		//	digit
+		char ch='5';
+		if(Character.isDigit(ch)){
+			System.out.println( "It is a digit number");
+		}
+			else {
+				System.out.println("It is a not digit number");
+		
+		}
+	
+//	convert into lower case and lower case
+		char  ch='m';
+		char result=Character.toUpperCase(ch);
+		System.out.println(result);
+//		convert into upercase to lowercase
+		char ch='L';
+		char result=Character.toLowerCase(ch);
+		System.out.println(result);
+//		whitespace
+		char ch = ' ';
+
+		if (Character.isWhitespace(ch)) {
+		    System.out.println("It is a whitespace");
+		}
+		else {
+		    System.out.println("It is not whitespace");
+		}			
+//		static
+	static void ok() {
+		System.out.println("kanishka");
+	}
+	public static void main (String[]args) {
+		ok();
+	}
+//	add
+	static void add(int a,int b) {
+		System.out.println("add:"+(a+b));
+	}
+	public static void main(String[]args) {
+		add(59,80);
+	}
+}
+	static int age() {
+		return 23;
+	}
+	public static void main(String[]args) {
+		System.out.println("My age is:"+age());
+	}
+}
+//	multiple  the return value
+	static int no(int a,int b ) {
+		return a*b;
+	}
+	public static void main(String[]args) {
+		int result =no(3,7);
+		System.out.println("result:"+result);
+	}
+	}
+//	even or odd
+	
+	    static void hii(int n) {
+
+	        if (n % 2 == 0) {
+	            System.out.println("even");
+	        }
+	        else {
+	            System.out.println("odd number");
+	        }
+	    }
+
+
 
 	}
 
