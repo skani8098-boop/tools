@@ -1,0 +1,183 @@
+package kanishka;
+
+public class intern {
+
+	public static void main(String[] args) {
+		String name="kanishka";
+		System.out.println("My name is:"+name);
+		System.out.println("length of myname:"+name.length());
+//		convert into a upper  case
+		String name="kanishka";
+		System.out.println(name.toUpperCase());
+//		convert into a lower case
+		String name="KANISHKA";
+		System.out.println(name.toLowerCase());
+//		first charchat
+		String name="Rasika";
+		System.out.println(name.charAt(0));
+//		they are both are equal
+		String str1="java";
+		String str2="java";
+		if(str1.equals(str2)) {
+			System.out.println("both string are equal");
+			}
+		else {
+			System.out.println("both strings are not  equal");
+		}
+//		replace python with java
+		String  name="I love python";
+		String  result=name.replace("python","java");
+		System.out.println(result);
+		// trim remove
+		String name="  k an i s h k a    ";
+	String result=name.trim();
+	System.out.println(result);
+//		square of 144
+		System.out.println(Math.sqrt(144));
+//		max of  two number
+		System.out.println(Math.max(60, 89));
+//		mini  of the two number
+		System.out.println(Math.min(79, 3));
+//		absc
+		System.out.println(Math.abs(-200));
+//		calculate the 2 and 5 math.pow
+		System.out.println(Math.pow(2, 5));
+//		round
+		System.out.println(Math.round(45.678));
+//		character of digit
+		char ch='2';
+		if(Character.isDigit(ch)) {
+			System.out.println("it is a digit");
+			}
+		else {
+			System.out.println("it is a not digit");
+			System.out.println(Math.round(45.678));
+
+//		array using 
+		int[]arr= {50,60,70,80,90};
+		Arrays.sort(arr);
+		System.out.println(Arrays.toString(arr));
+//		user-defined method
+		static void ok() {
+			System.out.println("kanishka");
+			}
+		
+		public static void main(String[]args) {
+			ok();
+//	add two number
+	static void add(int a,int b) {
+		System.out.println("sum:"+(a+b));
+	}
+		public static void main(String[]args ) {
+			add(10,40);
+		}
+		
+//	sub two number
+	static void sub(int a,int b) {
+		System.out.println("sum:"+(a-b));
+	}
+	public static void main(String[]args) {
+		sub(30,67);
+	}
+	}
+//	multiply
+	static void hii(int a,int b) {
+		System.out.println("sum:"+(a*b));
+	}
+	public static void main(String[]args) {
+		hii(39,8);
+	}
+}
+//cube number
+	static void name( int num) {
+		int result=num*num*num;
+		System.out.println("cube="+result);
+		}
+	public static void main(String[]args) {
+		name(5);
+	}
+}
+/	even or odd
+	static void string(int n) {
+		if(n%2==0) {
+			System.out.println("even");
+		}
+		else {
+			System.out.println("odd");
+		}
+	}
+		public static void main(String[]args) {
+			string(6);
+		}
+			
+		}
+static   int lemon(int a,int b) {
+		if(a>b) {
+			return a;
+		}
+		else {
+			return b;
+		}
+	}
+		public static void main(String[]args) {
+			System.out.println(lemon(30,60));
+		}
+		}
+	
+	//area of rectangle
+	static void area(int length,int width) {
+		int  result=length*width;
+		System.out.println("Area of  a rectangle:"+result);
+	}
+	public static void main(String[]args) {
+		area(10,5);
+	}
+	}
+	//simple intereset
+	static void simple(int p,int t,int s) {
+		int  result=(p*t*s)/100;
+		System.out.println("simple interset="+result);
+	}
+	public static void main(String[]args) {
+		simple(10,60,40);
+	}
+//	factorial
+	static void factorial(int num) {
+		int fact=1;
+		for(int i=1;i<=num;i++) {
+			fact=fact*i;
+			System.out.println("factorial="+fact);
+		}
+	}
+		public static void main(String[]args) {
+			factorial(5);
+//reverse a number
+	static void reverse() {
+		int num=1234;
+		System.out.println("Reverse=4321");
+	}
+	public static void main(String[]args) {
+		reverse();
+	}
+}
+			
+		}
+		
+		
+		
+	}
+
+	
+	
+	
+	
+		
+			
+		}
+	
+	
+	
+			
+
+}
+}
