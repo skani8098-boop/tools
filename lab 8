@@ -1,0 +1,183 @@
+package kanishka;
+import java.io.File;
+import java.io.IOException;
+
+
+public class flow {
+
+	public static void main(String[] args) throws IOException{
+//		file handling
+		File F= new File("Student.txt");
+		if(F.createNewFile()) {
+			System.out.println("File created successfully");
+		}
+		else {
+			System.out.println("File aleraddy exists");
+		}
+\
+//		file is aleready exixts
+		File f=new File("Student.txt");
+		if(f.exists()) {
+			System.out.println("File is exists");
+		}
+		else {
+			System.out.println("file not is exits");
+		}
+	
+//		student details named
+		File f=new File("Student detail");
+		if(f.mkdir()) {
+			System.out.println("file is created");
+			
+		}
+		else {
+			System.out.println("file is alerady is exists");
+		}
+//		folder 
+		File f=new File("Student Details");
+		if(f.mkdir()) {
+			System.out.println("folder created successfully");
+		}
+		else {
+			System.out.println("folder aleready is exists");
+		}
+		//		file delete
+		File f= new File("Student.txt");
+		if(f.delete()) {
+			System.out.println("File deleted successfully");
+		}
+		else {
+			System.out.println("file not deleted found");
+		}
+//		append file writter
+		FileWriter FW=new FileWriter("Student.txt");
+		FW.write("name:kanishka");
+		FW.write("course:java");
+		FW.write("age:23");
+		FW.close();
+		System.out.println("written successfully");
+	
+//		employe details
+		FileWriter FW= new FileWriter("Employe .txt");
+		FW.write("Employe Id:34");
+		FW.write("Name:kanishka");
+		FW.write("department:fullstack");
+		FW.write("salary:60,000");
+		FW.close();
+}
+//	file handling
+
+		System.out.println("Written successfully");
+FileWriter FW=new FileWriter("student txt.true");
+		FW.write("She learn java file handling");
+		FW.close();
+		System.out.println("Append");
+		}
+//		writen five student names
+		FileWriter FW=new FileWriter("student.txt");
+		FW.write("kanishka");
+		FW.write("Rasika");
+		FW.write("Rajeshwari");
+		FW.write("lojini");
+		FW.write("sasitka");
+		FW.close();
+		System.out.println("named was saved successfully");
+}
+//		append
+		FileWriter FW=new FileWriter("Student.txt ,true");
+		FW.write("kanishka");
+		FW.close();
+		System.out.println("new name added in the append success fully");
+		
+}
+//		file reader
+		FileReader Fr=new FileReader("student.txt");
+		int ch;
+		while((ch=Fr.read())!=-1) {
+			System.out.println(ch);
+		}
+		Fr.close();
+			}
+//	for loop
+		FileReader Fr=new FileReader("student.txt");
+		for(int ch=Fr.read();ch!=-1;ch=Fr.read()) {
+			System.out.println((char)ch);
+		}
+
+		Fr.close();
+}
+//		file count
+		FileReader Fr=new FileReader("Student.txt");
+		
+		int ch;
+		int count=0;
+		while((ch=Fr.read())!=-1) {
+			count++;
+		}
+		Fr.close();
+		System.out.println("Total characters:"+count);
+		
+		
+}
+//buffer reader		
+		BufferedReader Br=new BufferedReader(new FileReader("student.txt")
+				);
+		int count=0;
+		while(Br.readLine()!=null) {
+			count++;
+			
+		}
+		Br.close();
+		System.out.println("total lines:"+count);
+			
+
+}
+//	employee 
+		FileReader Fr=new FileReader("employee.text");
+		int ch;
+		while((ch=Fr.read())!=-1){
+			System.out.println((char)ch);
+			
+		}
+		Fr.close();
+
+
+	}
+//		exist file
+		File F=new File("student.txt");
+		System.out.println(F.exists());
+
+}
+//		read the file
+		File F=new File("Student.txt");
+		System.out.println("Read permission:"+F.canRead());
+}
+//	write file
+	File F=new File("Student.txt");
+	System.out.println("Write permission:"+F.canWrite());
+		
+
+
+
+
+		
+				
+
+
+
+		
+		
+
+
+
+
+		
+		
+		
+
+
+	
+
+	}
+
+}
