@@ -1,0 +1,115 @@
+package kanishka;
+import java.util.Scanner;
+import java.io.*;
+
+
+public class Student {
+//	class+object
+	String course ="java";
+	void display() {
+		System.out.println("course:"+course);
+		  
+	}
+	public static void main(String[]args) {
+		Student S= new Student();
+		S.display();
+	}
+//multiple  object
+	String name;
+	int age;
+	String course;
+	void display() {
+		System.out.println("Student details");
+		System.out.println("Name:"+name);
+		System.out.println("Age:"+age);
+		System.out.println("Course:"+course);
+					
+		}
+	public static void main(String[]args) {
+		Student S1=new Student();
+		S1.name="kanishka";
+		S1.age=23;
+		S1.course="java";
+		Student S2=new Student();
+		S2.name="rasika";
+		S2.age=22;
+		S2.course="python";
+		S1.display();
+		S2.display();
+}
+	
+//	user -input.
+		Scanner Sc=new Scanner(System.in);
+		Student S=new Student();
+		System.out.println("Enter your name:");
+		S1.name=Sc.nextLine();
+		System.out.println("Enter your age");
+		S1.age=Sc.nextInt();
+		Sc.nextLine();
+		System.out.println("Enter your course");
+		S1.course=Sc.nextLine();
+		S1.display();
+		Sc.close();
+	}
+// mulilevel
+	class grandfather{
+		void fun1() {
+			System.out.println("grand father");
+		}
+	}
+	class Father extends grandfather{
+		void fun2() {
+			System.out.println("Father inherities grandfather");
+		}
+		
+	}
+	public class Inheritence extends Father{
+		void fun3() {
+			System.out.println("son inherited father");
+		}
+		public static void  main(String[]args) {
+			Inheritence m=new Inheritence();
+			m.fun1();
+			m.fun2();
+			m.fun3();
+		}
+//	hierachical 
+	class father{
+		void fun1() {
+			System.out.println("Father help");
+		}
+	}
+	class Mother extends father{
+		void fun2() {
+			System.out.println(" motherasks father");
+		}
+		
+	}
+	class sister extends father{
+		void fun2(){
+			System.out.println("sister asks father");
+			
+		}
+		
+	}
+	public class inheritance extends father{
+		void fun3() {
+			System.out.println("You need money");
+		}
+		
+	}
+	public static void main(String[]args) {
+	Mother m= new Mother();
+		m.fun1();
+		m.fun2();
+		sister s=new sister();
+		s.fun1();
+		s.fun2();
+		inheritance i=new inheritance();
+		i.fun1();
+		i.fun3();
+		
+	}
+		
+
+
